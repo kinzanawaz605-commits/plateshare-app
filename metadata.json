@@ -1,0 +1,6 @@
+{
+  "name": "PlateShare",
+  "description": "A highly interactive social recipe-sharing mobile-first application with interactive checklists, story previews, recipe posts, and simulated cooking actions.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
